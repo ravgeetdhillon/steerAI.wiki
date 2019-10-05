@@ -2,16 +2,47 @@
 
 SteerAI is our machine learning project to achieve the ambition of self-driving cars. The prospect of self-driving cars will improve the accessibility for blind, old and disabled people. So this our effort to contribute to this project.
 
-## Data Collection
+## Setup
 
-Any open-world game can be used to collect the data for this project. We need two types of data:
+1. Clone the project locally
+    ```
+    git clone https://github.com/ravgeetdhillon/steerAI.git
+    ```
 
-* **Images**: These will serve the purpose of sending the input to our machine learning model.
+2. Change into the directory
+    ```
+    cd steerAI
+    ```
 
-* **Key Strokes**: For each image, the action will be recorded in the form of keystrokes from the keyboard. The actions can be steer left, steer right or accelerate.
+3. Create a virtual environment for Python
+    ```
+    virtualenv venv
+    ```
 
-## Training the Model
+4. Install all the dependencies
+    ```
+    pip install -r requirements.txt
+    ```
 
-We are thinking of using the Convolutional Neural Network for this project. 
+5. You are ready to go.
 
-> Note: We are working on this project as part of our Machine Learning (CSL-478) course in the graduation degree of Bachelor of Technology in Computer Science and Engineering.
+## People
+
+* [Ravgeet Dhillon](https://github.com/ravgeetdhillon)
+* [Sharvan Sharma](https://github.com/sharvan-sharma)
+* [Robin Kataria](https://github.com/robinkataria)
+
+## Others
+
+1. If you find a bug in the code, you can create a issue and tag the relevant person.
+
+2. Use proper coding style.
+
+3. Write clean and consise code and donot forget to add documentation.
+
+4. All the ideas will be put in the [Chat wiki](https://github.com/ravgeetdhillon/steerAI/wiki/Chat).
+
+## Links
+
+* [Roadmap](https://github.com/ravgeetdhillon/steerAI/wiki/Roadmap)
+* [Chat](https://github.com/ravgeetdhillon/steerAI/wiki/Chat)
