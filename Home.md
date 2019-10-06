@@ -18,13 +18,17 @@ SteerAI is our machine learning project to achieve the ambition of self-driving 
     ```
     virtualenv venv
     ```
+4. Activate the virtual environment(if you are Windows user):
+    ```
+    venv\scripts\activate
+    ```
 
-4. Install all the dependencies
+5. Install all the dependencies
     ```
     pip install -r requirements.txt
     ```
 
-5. You are ready to go.
+6. You are ready to go.
 
 ## People
 
