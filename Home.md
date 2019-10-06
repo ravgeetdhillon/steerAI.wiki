@@ -35,7 +35,7 @@ SteerAI is our machine learning project to achieve the ambition of self-driving 
 * [Ravgeet Dhillon](https://github.com/ravgeetdhillon)
 * [Sharvan Sharma](https://github.com/sharvan-sharma)
 * [Robin Kataria](https://github.com/robinkataria)
-* Rishi Raj
+* [Rishi Raj](https://github.com/rishiraj4u)
 * Prateek Goyal
 
 ## Others
